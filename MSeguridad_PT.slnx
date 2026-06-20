@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Capa_Datos/Capa_Datos.csproj" Id="539ffd0a-5bf1-44e7-9be3-597d17ffb547" />
+  <Project Path="Capa_Negocio/Capa_Negocio.csproj" Id="4b0bf464-b0af-4456-a45e-b3eb586b2a79" />
+  <Project Path="MSeguridad_PT/MSeguridad_PT.csproj" Id="2b5b4fe9-262f-4190-a942-fa973197dcf8" />
+</Solution>

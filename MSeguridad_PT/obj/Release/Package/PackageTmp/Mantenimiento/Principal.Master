@@ -1,0 +1,153 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Principal.master.cs" Inherits="MSeguridad_PT.Mantenimiento.Principal" %>
+
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portal Gamer | Dashboard</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <style>
+        body { font-family: 'Roboto Serif', serif; background-color: #0f172a; color: #f1f5f9; }
+        .bg-boxdark { background-color: #1e293b; }
+        .nav-link { @apply group relative flex items-center gap-2.5 rounded-md py-2 px-4 font-medium text-slate-300 duration-300 ease-in-out hover:bg-purple-600 hover:text-white; }
+        .nav-link.active { background-color: #7c3aed; color: white; }
+    </style>
+
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+
+<body x-data="{ sidebarToggle: false }" class="bg-slate-900 text-slate-200">
+    <form id="form1" runat="server">
+        <div class="flex h-screen overflow-hidden">
+            
+            <!-- ====== SIDEBAR ====== -->
+            <aside class="absolute left-0 top-0 z-50 flex h-screen w-72 flex-col overflow-y-hidden bg-slate-800 duration-300 ease-linear lg:static lg:translate-x-0 border-r border-slate-700"
+                   :class="sidebarToggle ? 'translate-x-0' : '-translate-x-full'">
+                
+                <div class="flex items-center justify-between gap-2 px-6 py-6 border-b border-slate-700">
+                    <h1 class="text-white text-2xl font-bold tracking-widest text-purple-500">PORTAL PROD</h1>
+                    <button type="button" class="block lg:hidden text-slate-400 hover:text-white" @click.stop="sidebarToggle = !sidebarToggle">✖</button>
+                </div>
+
+                <div class="flex flex-col overflow-y-auto duration-300 ease-linear">
+                    <nav class="mt-5 px-4 lg:mt-9 lg:px-6">
+
+                        <!-- ===== MENÚ ADMIN ===== -->
+                        <asp:Panel ID="pnl_adm" runat="server" Visible="false">
+                            <h3 class="mb-4 ml-4 text-xs font-semibold text-slate-500 uppercase tracking-widest">Administración</h3>
+                            <ul class="mb-6 flex flex-col gap-1">
+                                <li>
+                                    <a href="Adm.aspx" class="group relative flex items-center gap-2.5 rounded-md py-2 px-4 font-medium text-slate-300 duration-300 ease-in-out hover:bg-purple-600 hover:text-white">
+                                        Panel de Control
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="Adm_Usuarios.aspx" class="group relative flex items-center gap-2.5 rounded-md py-2 px-4 font-medium text-slate-300 duration-300 ease-in-out hover:bg-purple-600 hover:text-white">
+                                        Gestión de Usuarios
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="Adm_Proveedores.aspx" class="group relative flex items-center gap-2.5 rounded-md py-2 px-4 font-medium text-slate-300 duration-300 ease-in-out hover:bg-purple-600 hover:text-white">
+                                        Gestión de Proveedores
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="Adm_Productos.aspx" class="group relative flex items-center gap-2.5 rounded-md py-2 px-4 font-medium text-slate-300 duration-300 ease-in-out hover:bg-purple-600 hover:text-white">
+                                        Gestión de Productos
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="Catalogo.aspx" class="group relative flex items-center gap-2.5 rounded-md py-2 px-4 font-medium text-slate-300 duration-300 ease-in-out hover:bg-purple-600 hover:text-white">
+                                        Catálogo
+                                    </a>
+                                </li>
+
+                            </ul>
+                            <h3 class="mb-4 ml-4 text-xs font-semibold text-slate-500 uppercase tracking-widest">Zona Arcade</h3>
+                            <ul class="mb-6 flex flex-col gap-1">
+                                <li>
+                                    <a href="Usu.aspx" class="group relative flex items-center gap-2.5 rounded-md py-2 px-4 font-medium text-slate-300 duration-300 ease-in-out hover:bg-purple-600 hover:text-white">
+                                        Juegos
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="Perfil.aspx" class="group relative flex items-center gap-2.5 rounded-md py-2 px-4 font-medium text-slate-300 duration-300 ease-in-out hover:bg-purple-600 hover:text-white">
+                                        Mi Perfil
+                                    </a>
+                                </li>
+                            </ul>
+                        </asp:Panel>
+
+                        <!-- ===== MENÚ USUARIO ===== -->
+                        <asp:Panel ID="pnl_usu" runat="server" Visible="false">
+                            <h3 class="mb-4 ml-4 text-xs font-semibold text-slate-500 uppercase tracking-widest">Zona Arcade</h3>
+                            <ul class="mb-6 flex flex-col gap-1">
+                                <li>
+                                    <a href="Usu.aspx" class="group relative flex items-center gap-2.5 rounded-md py-2 px-4 font-medium text-slate-300 duration-300 ease-in-out hover:bg-purple-600 hover:text-white">
+                                        Los Juegos
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="Perfil.aspx" class="group relative flex items-center gap-2.5 rounded-md py-2 px-4 font-medium text-slate-300 duration-300 ease-in-out hover:bg-purple-600 hover:text-white">
+                                        Mi Perfil
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="Catalogo.aspx" class="group relative flex items-center gap-2.5 rounded-md py-2 px-4 font-medium text-slate-300 duration-300 ease-in-out hover:bg-purple-600 hover:text-white">
+                                        Catálogo
+                                    </a>
+                                </li>
+                            </ul>
+                        </asp:Panel>
+
+                    </nav>
+                </div>
+            </aside>
+
+            <!-- ====== MAIN CONTENT ====== -->
+            <div class="relative flex flex-1 flex-col overflow-y-auto overflow-x-hidden">
+                
+                <!-- HEADER -->
+                <header class="sticky top-0 z-40 flex w-full bg-slate-800 border-b border-slate-700">
+                    <div class="flex flex-grow items-center justify-between px-4 py-4 md:px-6 2xl:px-11">
+                        <div class="flex items-center gap-2 sm:gap-4 lg:hidden">
+                            <button type="button" class="z-50 block rounded-sm border border-slate-600 bg-slate-700 p-1.5 shadow-sm text-white" @click.stop="sidebarToggle = !sidebarToggle">
+                                ☰ Menú
+                            </button>
+                        </div>
+                        <div class="hidden sm:block"></div>
+                        
+                        <div class="flex items-center gap-4">
+                            <!-- Foto de perfil mini -->
+                            <asp:Image ID="imgFotoPerfil" runat="server" CssClass="w-9 h-9 rounded-full object-cover border-2 border-purple-500" AlternateText="Foto" Visible="false" />
+                            <div class="text-right">
+                                <span class="block text-xs text-slate-400">Bienvenido,</span>
+                                <asp:Label ID="lbl_nse" runat="server" CssClass="block text-sm font-bold text-white"></asp:Label>
+                            </div>
+                            <asp:LinkButton ID="btn_cerrar" runat="server" CssClass="rounded-lg px-4 py-2 text-sm font-bold text-white bg-red-500 hover:bg-red-600 transition-colors shadow-md" OnClick="btn_cerrar_Click">
+                                SALIR
+                            </asp:LinkButton>
+                        </div>
+                    </div>
+                </header>
+
+                <!-- CONTENT -->
+                <main>
+                    <div class="mx-auto max-w-screen-2xl p-4 md:p-6 2xl:p-10">
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </form>
+</body>
+</html>

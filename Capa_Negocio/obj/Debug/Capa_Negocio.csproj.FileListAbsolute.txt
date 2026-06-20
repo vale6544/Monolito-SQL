@@ -1,0 +1,13 @@
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\bin\Debug\Capa_Negocio.dll
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\bin\Debug\Capa_Negocio.pdb
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\bin\Debug\Capa_Datos.dll
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\bin\Debug\QRCoder.dll
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\bin\Debug\SimpleCrypto.dll
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\bin\Debug\Capa_Datos.pdb
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\bin\Debug\Capa_Datos.dll.config
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\bin\Debug\QRCoder.xml
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.AssemblyReference.cache
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\obj\Debug\Capa_Negocio.csproj.CoreCompileInputs.cache
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\obj\Debug\Capa_Neg.64FC8661.Up2Date
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\obj\Debug\Capa_Negocio.dll
+C:\Users\ibarr\source\repos\MSeguridad_PT\Capa_Negocio\obj\Debug\Capa_Negocio.pdb

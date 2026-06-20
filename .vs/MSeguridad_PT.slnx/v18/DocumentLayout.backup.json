@@ -1,0 +1,583 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|c:\\users\\ibarr\\source\\repos\\mseguridad_pt\\mseguridad_pt\\seguridad\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\seguridad\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\adm_productos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\adm_productos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\adm_productos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\adm_productos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\adm_proveedores.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\adm_proveedores.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\adm_proveedores.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\adm_proveedores.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{539FFD0A-5BF1-44E7-9BE3-597D17FFB547}|Capa_Datos\\Capa_Datos.csproj|c:\\users\\ibarr\\source\\repos\\mseguridad_pt\\capa_datos\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{539FFD0A-5BF1-44E7-9BE3-597D17FFB547}|Capa_Datos\\Capa_Datos.csproj|solutionrelative:capa_datos\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ibarr\\Documents\\CLASES\\4CUARTO\\PublicacionProyecto\\Web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0BF464-B0AF-4456-A45E-B3EB586B2A79}|Capa_Negocio\\Capa_Negocio.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\capa_negocio\\cn_proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0BF464-B0AF-4456-A45E-B3EB586B2A79}|Capa_Negocio\\Capa_Negocio.csproj|solutionrelative:capa_negocio\\cn_proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0BF464-B0AF-4456-A45E-B3EB586B2A79}|Capa_Negocio\\Capa_Negocio.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\capa_negocio\\cn_producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0BF464-B0AF-4456-A45E-B3EB586B2A79}|Capa_Negocio\\Capa_Negocio.csproj|solutionrelative:capa_negocio\\cn_producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\principal.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\principal.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\adm_usuarios.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\adm_usuarios.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\adm.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\adm.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\perfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\perfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\usu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\usu.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\perfil.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\perfil.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\estadisticas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\estadisticas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\catalogo.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\catalogo.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\catalogo.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\catalogo.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\estadisticas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\estadisticas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\principal.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\principal.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\adm.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\adm.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0BF464-B0AF-4456-A45E-B3EB586B2A79}|Capa_Negocio\\Capa_Negocio.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\capa_negocio\\cn_whatsapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0BF464-B0AF-4456-A45E-B3EB586B2A79}|Capa_Negocio\\Capa_Negocio.csproj|solutionrelative:capa_negocio\\cn_whatsapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\seguridad\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\seguridad\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0BF464-B0AF-4456-A45E-B3EB586B2A79}|Capa_Negocio\\Capa_Negocio.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\capa_negocio\\mail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0BF464-B0AF-4456-A45E-B3EB586B2A79}|Capa_Negocio\\Capa_Negocio.csproj|solutionrelative:capa_negocio\\mail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\usu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\usu.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\mantenimiento\\adm_usuarios.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\mantenimiento\\adm_usuarios.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\seguridad\\2fa.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\seguridad\\2fa.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\seguridad\\2fa.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\seguridad\\2fa.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\seguridad\\recuperar.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\seguridad\\recuperar.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\seguridad\\recuperar.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\seguridad\\recuperar.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\mseguridad_pt\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B5B4FE9-262F-4190-A942-FA973197DCF8}|MSeguridad_PT\\MSeguridad_PT.csproj|solutionrelative:mseguridad_pt\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B0BF464-B0AF-4456-A45E-B3EB586B2A79}|Capa_Negocio\\Capa_Negocio.csproj|C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\capa_negocio\\cn_tbl_usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B0BF464-B0AF-4456-A45E-B3EB586B2A79}|Capa_Negocio\\Capa_Negocio.csproj|solutionrelative:capa_negocio\\cn_tbl_usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\Login.aspx",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Seguridad\\Login.aspx",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\Login.aspx",
+              "RelativeToolTip": "MSeguridad_PT\\Seguridad\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-14T22:50:53.256Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Estadisticas.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Estadisticas.aspx.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Estadisticas.aspx.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Estadisticas.aspx.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Estadisticas.aspx.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAUwGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:51:47.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Web.config",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Web.config",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Web.config",
+              "RelativeToolTip": "MSeguridad_PT\\Web.config",
+              "ViewState": "AgIAAB4AAAAAAAAAAADwv04AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-15T00:50:54.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Adm_Productos.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Productos.aspx.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Adm_Productos.aspx.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Productos.aspx.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Adm_Productos.aspx.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAASwFQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:45:50.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Adm_Productos.aspx",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Productos.aspx",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Adm_Productos.aspx",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Productos.aspx",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Adm_Productos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-02T07:45:36.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\ibarr\\Documents\\CLASES\\4CUARTO\\PublicacionProyecto\\Web.config",
+              "RelativeDocumentMoniker": "..\\..\\..\\Documents\\CLASES\\4CUARTO\\PublicacionProyecto\\Web.config",
+              "ToolTip": "C:\\Users\\ibarr\\Documents\\CLASES\\4CUARTO\\PublicacionProyecto\\Web.config",
+              "RelativeToolTip": "..\\..\\..\\Documents\\CLASES\\4CUARTO\\PublicacionProyecto\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-03T11:04:47.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Settings.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Datos\\Properties\\Settings.Designer.cs",
+              "RelativeDocumentMoniker": "Capa_Datos\\Properties\\Settings.Designer.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Datos\\Properties\\Settings.Designer.cs",
+              "RelativeToolTip": "Capa_Datos\\Properties\\Settings.Designer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T11:33:35.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Estadisticas.aspx",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Estadisticas.aspx",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Estadisticas.aspx",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Estadisticas.aspx",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Estadisticas.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-02T07:51:24.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Catalogo.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Catalogo.aspx.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Catalogo.aspx.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Catalogo.aspx.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Catalogo.aspx.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAADwv1gAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:48:05.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Catalogo.aspx",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Catalogo.aspx",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Catalogo.aspx",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Catalogo.aspx",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Catalogo.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-02T07:47:52.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Adm_Proveedores.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Proveedores.aspx.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Adm_Proveedores.aspx.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Proveedores.aspx.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Adm_Proveedores.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:27:39.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Adm_Proveedores.aspx",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Proveedores.aspx",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Adm_Proveedores.aspx",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Proveedores.aspx",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Adm_Proveedores.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-02T07:27:19.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CN_Producto.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Negocio\\CN_Producto.cs",
+              "RelativeDocumentMoniker": "Capa_Negocio\\CN_Producto.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Negocio\\CN_Producto.cs",
+              "RelativeToolTip": "Capa_Negocio\\CN_Producto.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAwGIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:25:05.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CN_Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Negocio\\CN_Proveedor.cs",
+              "RelativeDocumentMoniker": "Capa_Negocio\\CN_Proveedor.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Negocio\\CN_Proveedor.cs",
+              "RelativeToolTip": "Capa_Negocio\\CN_Proveedor.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAADwv7YAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:24:31.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CN_tbl_usuario.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Negocio\\CN_tbl_usuario.cs",
+              "RelativeDocumentMoniker": "Capa_Negocio\\CN_tbl_usuario.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Negocio\\CN_tbl_usuario.cs",
+              "RelativeToolTip": "Capa_Negocio\\CN_tbl_usuario.cs",
+              "ViewState": "AgIAAL4BAAAAAAAAAAAYwNQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T12:33:22.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Adm.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm.aspx.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Adm.aspx.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm.aspx.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Adm.aspx.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAIwF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T03:10:27.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Global.asax.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Global.asax.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Global.asax.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T10:07:57.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CN_WhatsApp.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Negocio\\CN_WhatsApp.cs",
+              "RelativeDocumentMoniker": "Capa_Negocio\\CN_WhatsApp.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Negocio\\CN_WhatsApp.cs",
+              "RelativeToolTip": "Capa_Negocio\\CN_WhatsApp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:11:00.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Seguridad\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\Login.aspx.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Seguridad\\Login.aspx.cs",
+              "ViewState": "AgIAACABAAAAAAAAAAAUwCUBAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T22:54:51.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Perfil.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Perfil.aspx.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Perfil.aspx.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Perfil.aspx.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Perfil.aspx.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAjwCoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:45:18.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Recuperar.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\Recuperar.aspx.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Seguridad\\Recuperar.aspx.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\Recuperar.aspx.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Seguridad\\Recuperar.aspx.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAIwHoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T03:46:47.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Usu.aspx",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Usu.aspx",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Usu.aspx",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Usu.aspx",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Usu.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-15T01:26:20.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Adm_Usuarios.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Usuarios.aspx.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Adm_Usuarios.aspx.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Usuarios.aspx.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Adm_Usuarios.aspx.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:42:43.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Adm_Usuarios.aspx",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Usuarios.aspx",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Adm_Usuarios.aspx",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm_Usuarios.aspx",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Adm_Usuarios.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-15T08:42:18.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Usu.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Usu.aspx.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Usu.aspx.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Usu.aspx.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Usu.aspx.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAwwEUAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:00:06.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Recuperar.aspx",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\Recuperar.aspx",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Seguridad\\Recuperar.aspx",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\Recuperar.aspx",
+              "RelativeToolTip": "MSeguridad_PT\\Seguridad\\Recuperar.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-15T03:46:33.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Perfil.aspx",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Perfil.aspx",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Perfil.aspx",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Perfil.aspx",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Perfil.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-15T08:44:32.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Adm.aspx",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm.aspx",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Adm.aspx",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Adm.aspx",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Adm.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-15T01:26:00.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "2FA.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\2FA.aspx.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Seguridad\\2FA.aspx.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\2FA.aspx.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Seguridad\\2FA.aspx.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAIwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T01:41:29.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "2FA.aspx",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\2FA.aspx",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Seguridad\\2FA.aspx",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Seguridad\\2FA.aspx",
+              "RelativeToolTip": "MSeguridad_PT\\Seguridad\\2FA.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-15T01:37:09.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Principal.Master.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Principal.Master.cs",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Principal.Master.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Principal.Master.cs",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Principal.Master.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvyUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T01:28:29.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Principal.Master",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Principal.Master",
+              "RelativeDocumentMoniker": "MSeguridad_PT\\Mantenimiento\\Principal.Master",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\MSeguridad_PT\\Mantenimiento\\Principal.Master",
+              "RelativeToolTip": "MSeguridad_PT\\Mantenimiento\\Principal.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-15T01:25:27.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Mail.cs",
+              "DocumentMoniker": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Negocio\\Mail.cs",
+              "RelativeDocumentMoniker": "Capa_Negocio\\Mail.cs",
+              "ToolTip": "C:\\Users\\ibarr\\source\\repos\\MSeguridad_PT\\Capa_Negocio\\Mail.cs",
+              "RelativeToolTip": "Capa_Negocio\\Mail.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAYwIgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T23:36:45.427Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
